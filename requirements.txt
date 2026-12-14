@@ -1,0 +1,11 @@
+# Runtime dependencies for BEYOND THE CLASSICAL — BB84 simulator
+# Python 3.12 is the currently tested project environment.
+# Versions are intentionally unpinned until a clean install is verified.
+
+streamlit
+pandas
+numpy
+plotly
+qiskit
+qiskit-aer
+reportlab
