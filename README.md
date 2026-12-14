@@ -190,7 +190,18 @@ Before publishing, inspect the staged file list:
 git status --short
 ```
 
-Ensure `venv/`, `.venv/`, `__pycache__/`, `.streamlit/secrets.toml`, environment files, and machine-specific files are not included. The current ignore rules also exclude generated PDF, CSV, and XLSX files; add a specific exception if a sample artifact is intentionally part of the repository.
+Ensure `venv/`, `.venv/`, `__pycache__/`, `.streamlit/secrets.toml`, environment files, and machine-specific files are not included. The current ignore rules also exclude generated PDF, CSV, and XLSX files; add a specific exception if a sample artifact is intentionally part of the repository. 
+
+
+ Live Demo
+
+Try BEYOND THE CLASSICAL here:
+
+🌐 "Launch the BB84 Quantum Key Distribution Simulator" (https://sanghamithraov-bb84-quantum-key-distribution-app-sdpxxg.streamlit.app/)
+
+The application is deployed using Streamlit Community Cloud and provides an interactive demonstration of the BB84 quantum key distribution protocol, including Alice–Bob communication, Eve's intercept-resend attack, QBER analysis, and educational cryptographic post-processing.
+
+«Note: This is an educational simulator, not a production-secure QKD system.»
 
 ## License
 
